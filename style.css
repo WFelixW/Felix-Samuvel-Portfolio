@@ -215,36 +215,74 @@ footer a { text-decoration: none; }
 ============================== */
 
 .resume-section {
-    background: var(--paper-dark);
-    color: var(--ink);
+    padding: 90px 8%;
+    background: #f3eddf;
+    color: #243c32;
+    text-align: center;
+}
+
+.resume-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.resume-heading {
+    margin-bottom: 35px;
 }
 
 .resume-heading .section-label {
-    color: var(--rust);
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #a66b43;
+    font-weight: 600;
 }
 
 .resume-heading h2 {
-    color: var(--ink);
+    font-size: 38px;
+    margin: 12px 0;
+    color: #243c32;
 }
 
 .resume-heading p {
-    color: var(--muted);
+    font-size: 15px;
+    color: #716d60;
+    line-height: 1.7;
 }
 
 .resume-preview {
-    border: 1px solid var(--line);
-    box-shadow: 8px 8px 0 var(--paper-dark);
+    width: 100%;
+    height: 700px;
+    background: #ffffff;
+    border: 1px solid #c8b99f;
+    box-shadow: 8px 8px 0px #d8c9ae;
+    overflow: hidden;
+}
+
+.resume-preview iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.resume-actions {
+    margin-top: 30px;
 }
 
 .resume-download {
-    background: var(--ink);
-    color: var(--paper-light);
-    border-color: var(--ink);
+    display: inline-block;
+    padding: 14px 30px;
+    background: #294638;
+    color: #f3eddf;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    border: 1px solid #294638;
+    transition: 0.3s ease;
 }
 
 .resume-download:hover {
-    background: var(--rust);
-    border-color: var(--rust);
+    background: #a66b43;
+    border-color: #a66b43;
     color: #ffffff;
 }
 
