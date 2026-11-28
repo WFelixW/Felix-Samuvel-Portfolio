@@ -21,8 +21,14 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: linear-gradient(rgba(238,229,212,.78), rgba(238,229,212,.78)), url("assets/images/copper-circuit-background.png") center top / cover fixed; font-family: var(--sans); line-height: 1.65; }
-a { color: inherit; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: linear-gradient(rgba(220,228,239,.88), rgba(220,228,239,.88)),
+              url("assets/images/copper-circuit-background.png") center top / cover fixed;
+  font-family: var(--sans);
+  line-height: 1.65;
+}a { color: inherit; }
 .paper-grain { position: fixed; inset: 0; pointer-events: none; z-index: 20; opacity: .12; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E"); }
 .wrap { width: min(1160px, 88%); margin-inline: auto; }
 .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 6%; border-bottom: 1px solid var(--line); background: rgba(238,229,212,.94); position: sticky; top: 0; z-index: 30; backdrop-filter: blur(8px); }
