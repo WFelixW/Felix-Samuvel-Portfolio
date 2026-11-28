@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Notes — Felix Samuvel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <nav class="nav"><a class="wordmark" href="index.html">FELIX<span>.</span></a><div class="nav-links"><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#toolkit">Toolkit</a><a href="index.html#contact">Contact</a></div><a class="nav-stamp" href="index.html#work">← ARCHIVE</a></nav>
+  <main class="wrap detail-page" id="projectDetail">
+    <a class="back-link" href="index.html#work">← BACK TO PROJECT ARCHIVE</a>
+    <p class="eyebrow" id="detailCategory">PROJECT NOTES / 01</p>
+    <h1 id="detailTitle">Project title</h1>
+    <p class="detail-lede" id="detailOverview"></p>
+    <section class="detail-block gallery-block">
+      <p class="eyebrow">BUILD LOG / VISUAL DOCUMENTATION</p>
+      <h2>Inside the project</h2>
+      <p class="gallery-lede">Design files, prototype stages and demonstrations from the build.</p>
+      <div class="detail-gallery" id="detailGallery"></div>
+    </section>
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+      <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+      <figure><img id="lightboxImage" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+      <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+    </div>
+    <section class="detail-block"><p class="eyebrow">THE OBJECTIVE</p><h2>What I set out to build</h2><p id="detailObjective"></p></section>
+    <section class="detail-block"><p class="eyebrow">MY CONTRIBUTION</p><h2>Design & implementation</h2><ul id="detailWork"></ul></section>
+    <div class="detail-columns">
+      <section class="detail-block"><p class="eyebrow">HARDWARE</p><h2>Components</h2><ul id="detailHardware"></ul></section>
+      <section class="detail-block"><p class="eyebrow">SOFTWARE</p><h2>Tools & firmware</h2><ul id="detailSoftware"></ul></section>
+    </div>
+    <section class="detail-block result-block"><p class="eyebrow">OUTCOME</p><h2>What worked</h2><p id="detailResults"></p></section>
+    <section class="detail-block media-guide"><p class="eyebrow">DOCUMENTATION NOTES</p><h2>Build record</h2><p id="detailMediaNote"></p></section>
+    <a class="button button-dark" id="githubLink" href="https://github.com/WFelixW" target="_blank" rel="noopener">View code / repository ↗</a>
+  </main>
+  <footer class="wrap"><span>© 2026 FELIX SAMUVEL</span><span>ENGINEERING PROJECT NOTES</span><a href="#projectDetail">BACK TO TOP ↑</a></footer>
+  <script src="projects.js"></script><script src="project.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eee5d4">
+  <meta name="description" content="Felix Samuvel — electronics, embedded systems, power electronics and product development portfolio.">
+  <title>Felix Samuvel — Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Roboto+Slab:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="wordmark" href="#top">FELIX<span>.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a><a href="#work">Selected work</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a>
+    </div>
+    <a class="nav-stamp" href="assets/Felix-Resume.pdf" target="_blank" rel="noopener">RESUME ↗</a>
+  </nav>
+
+  <main id="top">
+    <header class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> ELECTRONICS · EMBEDDED SYSTEMS · PRODUCT DEVELOPMENT</p>
+        <h1>Making ideas<br>work in the <em>real world.</em></h1>
+        <p class="hero-lede">I'm Felix, an Electrical & Electronics Engineering student interested in building practical electronic systems — from embedded controllers and custom PCBs to robotics and power electronics.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-link" href="#contact">Get in touch ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span>THANJAVUR, INDIA</span><span>EEE · SMART GRID & EV</span><span>OPEN TO INTERNSHIPS</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <!-- Replace this with a portrait or a photo of you working at your bench. -->
+        <img src="assets/images/felix-portrait.jpeg" alt="Portrait of Felix Samuvel"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="image-placeholder hero-placeholder"><span>IMAGE 00 / HERO</span><strong>Felix Samuvel</strong><small>Electrical & Electronics Engineering</small></div>
+        <div class="photo-caption"><span>FIG. 01</span> FIELD NOTES FROM THE WORKBENCH</div>
+        <div class="corner-note">DESIGN<br>BUILD<br>TEST<br>REFINE</div>
+      </div>
+    </header>
+
+    <section class="intro-strip">
+      <div class="wrap strip-inner">
+        <span class="strip-label">CURRENT INTERESTS</span>
+        <p>Embedded control <b>✳</b> PCB development <b>✳</b> EV systems <b>✳</b> Robotics <b>✳</b> Power electronics</p>
+      </div>
+    </section>
+
+    <section class="work-section wrap" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE PROJECT ARCHIVE / 001—004</p><h2>Selected works<span class="period">.</span></h2></div>
+        <p class="section-note">Four builds. Different problems.<br>One hands-on approach.</p>
+      </div>
+
+      <div class="archive-layout">
+        <div class="project-ring" aria-label="Interactive project gallery">
+          <div class="ring-orbit orbit-one"></div><div class="ring-orbit orbit-two"></div>
+          <div class="ring-center">
+            <div class="center-media" id="centerMedia">
+              <img id="previewImage" src="assets/images/01-multi-ecu-cover.jpeg" alt="Selected project preview">
+              <video id="previewVideo" muted loop playsinline preload="none" aria-label="Selected project video preview"></video>
+              <div class="center-fallback" id="centerFallback"><span>PROJECT ARCHIVE</span><strong>SELECT A<br>BUILD</strong><small>HOVER TO PREVIEW</small></div>
+            </div>
+            <div class="center-label"><span id="centerNumber">PROJECT 01 / 04</span><strong id="centerTitle">Multi-ECU CAN</strong></div>
+          </div>
+
+          <button class="orbit-project project-one is-active" data-project="multi-ecu" aria-label="Preview Multi-ECU CAN project">
+            <span class="orbit-thumb"><img src="assets/images/01-multi-ecu-cover.jpeg" alt=""><span class="thumb-placeholder">01</span></span><span class="orbit-caption">01 / MULTI-ECU</span>
+          </button>
+          <button class="orbit-project project-two" data-project="terraflow" aria-label="Preview TerraFlow project">
+            <span class="orbit-thumb"><img src="assets/images/02-terraflow-cover.png" alt=""><span class="thumb-placeholder">02</span></span><span class="orbit-caption">02 / TERRAFLOW</span>
+          </button>
+          <button class="orbit-project project-three" data-project="animatronic" aria-label="Preview Animatronic LLM Robot project">
+            <span class="orbit-thumb"><img src="assets/images/03-animatronic-cover.png" alt=""><span class="thumb-placeholder">03</span></span><span class="orbit-caption">03 / ANIMATRONIC</span>
+          </button>
+          <button class="orbit-project project-four" data-project="buck-converter" aria-label="Preview DC-DC buck converter project">
+            <span class="orbit-thumb"><img src="assets/images/04-buck-converter-cover.jpeg" alt=""><span class="thumb-placeholder">04</span></span><span class="orbit-caption">04 / DC-DC CONVERTER</span>
+          </button>
+          <span class="ring-mark mark-top">FIG. A</span><span class="ring-mark mark-bottom">SELECT / INSPECT / OPEN</span>
+        </div>
+
+        <aside class="project-info" aria-live="polite">
+          <div class="info-topline"><span id="infoIndex">01 — 04</span><span id="infoCategory">AUTOMOTIVE EMBEDDED</span></div>
+          <h3 id="infoTitle">Multi-ECU CAN<br>Communication EV Prototype</h3>
+          <p id="infoDescription">A distributed automotive control prototype built around multiple electronic control units communicating over a CAN bus.</p>
+          <div class="info-tags" id="infoTags"><span>ESP32</span><span>CAN BUS</span><span>VECTOR CANOE</span></div>
+          <div class="preview-hint"><span class="hint-dot"></span> HOVER A PROJECT TO VIEW ITS DEMO</div>
+          <button class="button button-rust" id="openProject">Open project file <span>↗</span></button>
+          <p class="info-footnote">GIF / VIDEO PREVIEW PLAYS IN THE CENTRE WHEN AVAILABLE</p>
+        </aside>
+      </div>
+      <p class="gallery-instruction"><span>↖</span> Select a project around the ring. Hover to preview; click to open its engineering notes.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-illustration">
+          <!-- Replace with a close-up of a PCB, soldering, or your workbench. -->
+          <img src="assets/images/multi-ecu-05-enclosure-build.png" alt="Assembled universal CAN ECU prototype"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="image-placeholder" style="display:none"><span>IMAGE 05 / DETAIL</span><strong>PCB / soldering / workbench photo</strong><small>assets/images/about-hardware.jpg</small></div>
+          <span class="illustration-label">WORKBENCH STUDY · NO. 05</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curious about what<br>happens <em>under the hood.</em></h2>
+          <p>I'm pursuing Electrical and Electronics Engineering with a specialization in Smart Grid and Electric Vehicles. I enjoy taking an idea beyond the screen — selecting components, designing circuits, writing firmware, assembling prototypes and figuring out why something doesn't work.</p>
+          <p>My interests sit across embedded systems, electronics prototyping, robotics, EV technologies and power conversion.</p>
+          <div class="fact-grid">
+            <div><span>01 / BASE</span><strong>Tamil Nadu, India</strong></div>
+            <div><span>02 / EDUCATION</span><strong>B.Tech · EEE</strong></div>
+            <div><span>03 / FOCUS</span><strong>Hardware & embedded</strong></div>
+            <div><span>04 / LOOKING FOR</span><strong>Internship opportunities</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolkit-section wrap" id="toolkit">
+      <div class="section-heading">
+        <div><p class="eyebrow">TOOLS OF THE TRADE</p><h2>My workbench<span class="period">.</span></h2></div>
+        <p class="section-note">Tools and technologies<br>I've worked with.</p>
+      </div>
+      <div class="toolkit-grid">
+        <article><span class="tool-number">01</span><h3>Embedded & firmware</h3><p>ESP32 · Arduino · Embedded C · UART · I²C · SPI · CAN</p></article>
+        <article><span class="tool-number">02</span><h3>Hardware & PCB</h3><p>KiCad · Schematic capture · PCB layout · Soldering · Prototyping</p></article>
+        <article><span class="tool-number">03</span><h3>Power & simulation</h3><p>MATLAB / Simulink · DC-DC conversion · MPPT · Power electronics</p></article>
+        <article><span class="tool-number">04</span><h3>Development tools</h3><p>Vector CANoe · VS Code · Python · Git · 3D printing</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-inner">
+        <div><p class="eyebrow eyebrow-light">THE NEXT BUILD</p><h2>Have a project<br>in mind?</h2><p>I'm open to internship opportunities, collaborations and conversations around electronics and product development.</p></div>
+        <div class="contact-links">
+          <!-- Replace the email and LinkedIn URL with your preferred contact details. -->
+          <a href="mailto:YOUR_EMAIL@example.com">EMAIL ME ↗</a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+          <a href="https://github.com/WFelixW" target="_blank" rel="noopener">GITHUB ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 FELIX SAMUVEL</span><span>DESIGNED / BUILT / TESTED WITH CURIOSITY</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

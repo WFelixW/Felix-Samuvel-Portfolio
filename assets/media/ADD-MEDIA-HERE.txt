@@ -1,0 +1,1 @@
+Place the GIF or MP4 demonstration files listed in README.md in this folder.
