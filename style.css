@@ -2,18 +2,18 @@
    Warm paper, graphite ink, oxide red and restrained technical details.
 */
 :root {
-  --paper: #eee5d4;
-  --paper-light: #f7f1e6;
-  --paper-dark: #e2d5bf;
+--paper: #DCE4EF;
+--paper-light: #EDF1F7;
+--paper-dark: #C8D3E2;
 
-  --ink: #172e57;
-  --muted: #53627a;
+--ink: #172E57;
+--muted: #53627A;
 
-  --rust: #315c9b;
-  --rust-dark: #203e70;
+--rust: #315C9B;
+--rust-dark: #203E70;
 
-  --olive: #456b9e;
-  --line: #b8c4d4;
+--olive: #456B9E;
+--line: #B4C2D5;
 
   --mono: "IBM Plex Mono", monospace;
   --sans: "IBM Plex Sans", sans-serif;
