@@ -5,12 +5,16 @@
   --paper: #eee5d4;
   --paper-light: #f7f1e6;
   --paper-dark: #e2d5bf;
-  --ink: #292923;
-  --muted: #716b5f;
-  --rust: #a94f32;
-  --rust-dark: #813b27;
-  --olive: #777653;
-  --line: #cfc2ab;
+
+  --ink: #172e57;
+  --muted: #53627a;
+
+  --rust: #315c9b;
+  --rust-dark: #203e70;
+
+  --olive: #456b9e;
+  --line: #b8c4d4;
+
   --mono: "IBM Plex Mono", monospace;
   --sans: "IBM Plex Sans", sans-serif;
   --serif: "Roboto Slab", Georgia, serif;
